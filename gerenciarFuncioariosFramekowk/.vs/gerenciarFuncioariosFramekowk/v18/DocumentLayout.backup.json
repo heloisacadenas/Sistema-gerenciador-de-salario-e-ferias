@@ -1,0 +1,390 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\visualizarsalario_dr.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|solutionrelative:visualizarsalario_dr.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\calculoferias.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|solutionrelative:calculoferias.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\calculoferias.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|solutionrelative:calculoferias.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\visualizarsalario_dr.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|solutionrelative:visualizarsalario_dr.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\visualizarfuncionarios_dp.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|solutionrelative:visualizarfuncionarios_dp.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\module1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|solutionrelative:module1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\calculosalarios_dr.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|solutionrelative:calculosalarios_dr.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\calculosalarios_dr.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|solutionrelative:calculosalarios_dr.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|c:\\users\\maria\\downloads\\projeto_final_si\\gerenciarfuncioariosframekowk\\cadastrofuncionarios_dp.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|solutionrelative:cadastrofuncionarios_dp.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\cadastrosuporte.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|solutionrelative:cadastrosuporte.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\formulariologin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|solutionrelative:formulariologin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\menudp.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|solutionrelative:menudp.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\menudr.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|solutionrelative:menudr.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\menusuporte.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|solutionrelative:menusuporte.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\visualizarferiasdpnova.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|solutionrelative:visualizarferiasdpnova.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\visualizarfuncionarios.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|solutionrelative:visualizarfuncionarios.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\visualizarferiasdpnova.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|solutionrelative:visualizarferiasdpnova.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\visualizarfuncionarios_dp.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|solutionrelative:visualizarfuncionarios_dp.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\cadastrofuncionarios_dp.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|solutionrelative:cadastrofuncionarios_dp.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\formulariologin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|solutionrelative:formulariologin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\cadastrosuporte.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|solutionrelative:cadastrosuporte.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\menusuporte.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|solutionrelative:menusuporte.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\menudr.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}|gerenciarFuncioariosFramekowk.vbproj|solutionrelative:menudr.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "formularioLogin.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\formularioLogin.vb",
+              "RelativeDocumentMoniker": "formularioLogin.vb",
+              "ToolTip": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\formularioLogin.vb [Design]",
+              "RelativeToolTip": "formularioLogin.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-03T20:53:16.462Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "visualizarSalario_dr.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\visualizarSalario_dr.vb",
+              "RelativeDocumentMoniker": "visualizarSalario_dr.vb",
+              "ToolTip": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\visualizarSalario_dr.vb [Design]",
+              "RelativeToolTip": "visualizarSalario_dr.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-03T20:53:32.723Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Module1.vb",
+              "DocumentMoniker": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\Module1.vb",
+              "RelativeDocumentMoniker": "Module1.vb",
+              "ToolTip": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\Module1.vb",
+              "RelativeToolTip": "Module1.vb",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwDEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-04T01:35:10.258Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "visualizarSalario_dr.vb",
+              "DocumentMoniker": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\visualizarSalario_dr.vb",
+              "RelativeDocumentMoniker": "visualizarSalario_dr.vb",
+              "ToolTip": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\visualizarSalario_dr.vb",
+              "RelativeToolTip": "visualizarSalario_dr.vb",
+              "ViewState": "AgIAAG8AAAAAAAAAAIAwwIoAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-04T00:20:24.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "calculoFerias.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\calculoFerias.vb",
+              "RelativeDocumentMoniker": "calculoFerias.vb",
+              "ToolTip": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\calculoFerias.vb [Design]",
+              "RelativeToolTip": "calculoFerias.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-13T00:20:38.276Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "calculoFerias.vb",
+              "DocumentMoniker": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\calculoFerias.vb",
+              "RelativeDocumentMoniker": "calculoFerias.vb",
+              "ToolTip": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\calculoFerias.vb",
+              "RelativeToolTip": "calculoFerias.vb",
+              "ViewState": "AgIAABgAAAAAAAAAAAAqwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-07T12:13:57.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "visualizarFuncionarios_dp.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\visualizarFuncionarios_dp.vb",
+              "RelativeDocumentMoniker": "visualizarFuncionarios_dp.vb",
+              "ToolTip": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\visualizarFuncionarios_dp.vb [Design]",
+              "RelativeToolTip": "visualizarFuncionarios_dp.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-03T20:53:28.409Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "calculoSalarios_dr.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\calculoSalarios_dr.vb",
+              "RelativeDocumentMoniker": "calculoSalarios_dr.vb",
+              "ToolTip": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\calculoSalarios_dr.vb [Design]",
+              "RelativeToolTip": "calculoSalarios_dr.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-13T00:20:38.276Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "calculoSalarios_dr.vb",
+              "DocumentMoniker": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\calculoSalarios_dr.vb",
+              "RelativeDocumentMoniker": "calculoSalarios_dr.vb",
+              "ToolTip": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\calculoSalarios_dr.vb",
+              "RelativeToolTip": "calculoSalarios_dr.vb",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAQwEQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-04T00:28:40.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "cadastroFuncionarios_dp.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\cadastroFuncionarios_dp.vb",
+              "RelativeDocumentMoniker": "cadastroFuncionarios_dp.vb",
+              "ToolTip": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\cadastroFuncionarios_dp.vb [Design]",
+              "RelativeToolTip": "cadastroFuncionarios_dp.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-13T00:20:38.282Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "cadastroSuporte.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\cadastroSuporte.vb",
+              "RelativeDocumentMoniker": "cadastroSuporte.vb",
+              "ToolTip": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\cadastroSuporte.vb [Design]",
+              "RelativeToolTip": "cadastroSuporte.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-03T20:53:06.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "menuDP.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\menuDP.vb",
+              "RelativeDocumentMoniker": "menuDP.vb",
+              "ToolTip": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\menuDP.vb [Design]",
+              "RelativeToolTip": "menuDP.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-03T20:53:20.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "menuDR.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\menuDR.vb",
+              "RelativeDocumentMoniker": "menuDR.vb",
+              "ToolTip": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\menuDR.vb [Design]",
+              "RelativeToolTip": "menuDR.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-03T20:53:22.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "menuSuporte.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\menuSuporte.vb",
+              "RelativeDocumentMoniker": "menuSuporte.vb",
+              "ToolTip": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\menuSuporte.vb [Design]",
+              "RelativeToolTip": "menuSuporte.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-03T20:53:26.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "visualizarFeriasDPnova.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\visualizarFeriasDPnova.vb",
+              "RelativeDocumentMoniker": "visualizarFeriasDPnova.vb",
+              "ToolTip": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\visualizarFeriasDPnova.vb [Design]",
+              "RelativeToolTip": "visualizarFeriasDPnova.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-03T23:44:54.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "visualizarFuncionarios.vb",
+              "DocumentMoniker": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\visualizarFuncionarios.vb",
+              "RelativeDocumentMoniker": "visualizarFuncionarios.vb",
+              "ToolTip": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\visualizarFuncionarios.vb",
+              "RelativeToolTip": "visualizarFuncionarios.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-07T14:40:36.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "visualizarFeriasDPnova.vb",
+              "DocumentMoniker": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\visualizarFeriasDPnova.vb",
+              "RelativeDocumentMoniker": "visualizarFeriasDPnova.vb",
+              "ToolTip": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\visualizarFeriasDPnova.vb",
+              "RelativeToolTip": "visualizarFeriasDPnova.vb",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAuwDkAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-03T23:45:04.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "visualizarFuncionarios_dp.vb",
+              "DocumentMoniker": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\visualizarFuncionarios_dp.vb",
+              "RelativeDocumentMoniker": "visualizarFuncionarios_dp.vb",
+              "ToolTip": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\visualizarFuncionarios_dp.vb",
+              "RelativeToolTip": "visualizarFuncionarios_dp.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-03T23:17:49.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "cadastroFuncionarios_dp.vb",
+              "DocumentMoniker": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\cadastroFuncionarios_dp.vb",
+              "RelativeDocumentMoniker": "cadastroFuncionarios_dp.vb",
+              "ToolTip": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\cadastroFuncionarios_dp.vb",
+              "RelativeToolTip": "cadastroFuncionarios_dp.vb",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAQwG4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-13T00:22:20.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "formularioLogin.vb",
+              "DocumentMoniker": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\formularioLogin.vb",
+              "RelativeDocumentMoniker": "formularioLogin.vb",
+              "ToolTip": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\formularioLogin.vb",
+              "RelativeToolTip": "formularioLogin.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-03T20:55:31.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "cadastroSuporte.vb",
+              "DocumentMoniker": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\cadastroSuporte.vb",
+              "RelativeDocumentMoniker": "cadastroSuporte.vb",
+              "ToolTip": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\cadastroSuporte.vb",
+              "RelativeToolTip": "cadastroSuporte.vb",
+              "ViewState": "AgIAALIAAAAAAAAAAAAAAA4AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-03T20:58:56.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "menuSuporte.vb",
+              "DocumentMoniker": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\menuSuporte.vb",
+              "RelativeDocumentMoniker": "menuSuporte.vb",
+              "ToolTip": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\menuSuporte.vb",
+              "RelativeToolTip": "menuSuporte.vb",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAABAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-03T20:58:11.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "menuDR.vb",
+              "DocumentMoniker": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\menuDR.vb",
+              "RelativeDocumentMoniker": "menuDR.vb",
+              "ToolTip": "C:\\Users\\maria\\Downloads\\projeto_FINAL_SI\\gerenciarFuncioariosFramekowk\\menuDR.vb",
+              "RelativeToolTip": "menuDR.vb",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAiwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-13T00:20:38.29Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

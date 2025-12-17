@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{2C1E981C-4452-4BB1-A0EB-B712DDA971F6}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>gerenciarFuncioariosFramekowk.My.MyApplication</StartupObject>
+    <RootNamespace>gerenciarFuncioariosFramekowk</RootNamespace>
+    <AssemblyName>gerenciarFuncioariosFramekowk</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>gerenciarFuncioariosFramekowk.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>gerenciarFuncioariosFramekowk.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Bunifu_UI_v1.52">
+      <HintPath>C:\Users\Aluno\Downloads\6UJZE5CVULTCQ9KEEPUF9GRIEKEDDJ\FRAMEWORK VB.NET\Bunifu_UI_v1.52.dll</HintPath>
+    </Reference>
+    <Reference Include="Guna.UI">
+      <HintPath>C:\Users\Aluno\Downloads\6UJZE5CVULTCQ9KEEPUF9GRIEKEDDJ\FRAMEWORK VB.NET\Guna.UI-Framework-Lib-master\Guna.UI WinForms\.net 4.0\Guna.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Threading.Tasks" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="cadastroFuncionarios_dp.Designer.vb">
+      <DependentUpon>cadastroFuncionarios_dp.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cadastroFuncionarios_dp.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="cadastroSuporte.Designer.vb">
+      <DependentUpon>cadastroSuporte.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cadastroSuporte.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="calculoFerias.Designer.vb">
+      <DependentUpon>calculoFerias.vb</DependentUpon>
+    </Compile>
+    <Compile Include="calculoFerias.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="calculoSalarios_dr.Designer.vb">
+      <DependentUpon>calculoSalarios_dr.vb</DependentUpon>
+    </Compile>
+    <Compile Include="calculoSalarios_dr.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formularioLogin.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formularioLogin.Designer.vb">
+      <DependentUpon>formularioLogin.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="menuDP.Designer.vb">
+      <DependentUpon>menuDP.vb</DependentUpon>
+    </Compile>
+    <Compile Include="menuDP.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="menuDR.Designer.vb">
+      <DependentUpon>menuDR.vb</DependentUpon>
+    </Compile>
+    <Compile Include="menuDR.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="menuSuporte.Designer.vb">
+      <DependentUpon>menuSuporte.vb</DependentUpon>
+    </Compile>
+    <Compile Include="menuSuporte.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Module1.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="visualizarFeriasDPnova.Designer.vb">
+      <DependentUpon>visualizarFeriasDPnova.vb</DependentUpon>
+    </Compile>
+    <Compile Include="visualizarFeriasDPnova.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="visualizarFuncionarios.Designer.vb">
+      <DependentUpon>visualizarFuncionarios.vb</DependentUpon>
+    </Compile>
+    <Compile Include="visualizarFuncionarios.vb" />
+    <Compile Include="visualizarFuncionarios_dp.Designer.vb">
+      <DependentUpon>visualizarFuncionarios_dp.vb</DependentUpon>
+    </Compile>
+    <Compile Include="visualizarFuncionarios_dp.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="visualizarSalario_dr.Designer.vb">
+      <DependentUpon>visualizarSalario_dr.vb</DependentUpon>
+    </Compile>
+    <Compile Include="visualizarSalario_dr.vb">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="cadastroFuncionarios_dp.resx">
+      <DependentUpon>cadastroFuncionarios_dp.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cadastroSuporte.resx">
+      <DependentUpon>cadastroSuporte.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="calculoFerias.resx">
+      <DependentUpon>calculoFerias.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="calculoSalarios_dr.resx">
+      <DependentUpon>calculoSalarios_dr.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formularioLogin.resx">
+      <DependentUpon>formularioLogin.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="menuDP.resx">
+      <DependentUpon>menuDP.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="menuDR.resx">
+      <DependentUpon>menuDR.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="menuSuporte.resx">
+      <DependentUpon>menuSuporte.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="visualizarFeriasDPnova.resx">
+      <DependentUpon>visualizarFeriasDPnova.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="visualizarFuncionarios.resx">
+      <DependentUpon>visualizarFuncionarios.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="visualizarFuncionarios_dp.resx">
+      <DependentUpon>visualizarFuncionarios_dp.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="visualizarSalario_dr.resx">
+      <DependentUpon>visualizarSalario_dr.vb</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="ADODB">
+      <Guid>{B691E011-1797-432E-907A-4D8C69339129}</Guid>
+      <VersionMajor>6</VersionMajor>
+      <VersionMinor>1</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bin\Debug\imagens\olhoAberto.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bin\Debug\imagens\olhoFechado.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+</Project>
