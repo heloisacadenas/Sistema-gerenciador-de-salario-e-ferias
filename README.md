@@ -10,6 +10,8 @@ Trabalho universitário interdisciplinar para as disciplinas de Engenharia de So
 - SQL
 - Visual Studio 2022
 - PHP My Admin
+- Astah
+- Microsoft World
 
 ---
 
